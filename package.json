@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-migration-agent-tools",
+  "private": true,
+  "description": "Local Filesystem MCP server for the Obsidian migration agent",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server-filesystem": "2.2.0"
+  }
+}

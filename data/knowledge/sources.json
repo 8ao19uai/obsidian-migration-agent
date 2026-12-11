@@ -1,0 +1,12 @@
+{
+  "github.md": {
+    "GitHub 仓库内的相对链接": ["github-relative-links", "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#relative-links"],
+    "GitHub Markdown 图片": ["github-images", "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images"],
+    "GitHub 标题锚点": ["github-section-links", "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links"]
+  },
+  "obsidian.md": {
+    "Obsidian 内部链接格式": ["obsidian-links", "https://obsidian.md/help/links"],
+    "Obsidian 文件嵌入": ["obsidian-embeds", "https://obsidian.md/help/embeds"],
+    "Obsidian 附件存放位置": ["obsidian-attachments", "https://obsidian.md/help/attachments"]
+  }
+}

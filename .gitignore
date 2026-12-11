@@ -1,0 +1,47 @@
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# 本地凭证与 Obsidian 工作区配置
+.env
+.env.*
+!/.env.example
+*.pem
+*.key
+.obsidian/
+
+# 本地诊断缓存、会话和临时检出
+data/runtime/
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.milvus
+*.log
+
+# 评测新输出留在本地，公开仓库只保留已审核的脱敏记录
+/eval/results/*.jsonl
+!/eval/results/casefix-rerun.jsonl
+!/eval/results/delivery-final.jsonl
+!/eval/results/delivery-focused.jsonl
+!/eval/results/delivery-full.jsonl
+!/eval/results/diagnostic-rerun.jsonl
+!/eval/results/e21-after-fix-1.jsonl
+!/eval/results/e21-after-fix-2.jsonl
+!/eval/results/e21-after-fix-3.jsonl
+!/eval/results/e21-before-fix-1.jsonl
+!/eval/results/post-fix.jsonl
+!/eval/results/pre-fix.jsonl
